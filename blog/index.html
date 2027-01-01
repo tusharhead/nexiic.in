@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>WhatsApp Business & AI Automation Blog | NEXIIC</title>
+
+<meta name="description" content="Explore practical guides, tips and insights on WhatsApp Business API, chatbots, customer communication and AI automation for Indian businesses.">
+
+<meta name="robots" content="index, follow">
+
+<link rel="canonical" href="https://nexiic.in/blog/">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="NEXIIC Blog | WhatsApp Business & AI Automation">
+<meta property="og:description" content="Practical guides and insights to help businesses improve customer communication with WhatsApp and AI automation.">
+<meta property="og:url" content="https://nexiic.in/blog/">
+
+<meta name="theme-color" content="#102c28">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  "name": "NEXIIC Blog",
+  "url": "https://nexiic.in/blog/",
+  "description": "Guides and insights about WhatsApp Business API, chatbots and AI automation.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "NEXIIC",
+    "url": "https://nexiic.in/"
+  }
+}
+</script>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #263247;
+    line-height: 1.7;
+    background: #ffffff;
+}
+
+header {
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+    color: #176b55;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #263247;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #16835f;
+}
+
+.hero {
+    background: #f0f8f5;
+    padding: 75px 20px;
+    text-align: center;
+}
+
+.hero span {
+    color: #16835f;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: clamp(34px, 5vw, 48px);
+    color: #172d3d;
+    margin: 15px 0;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: auto;
+    color: #64748b;
+    font-size: 17px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 65px auto;
+    padding: 0 22px;
+}
+
+.section-heading {
+    margin-bottom: 30px;
+}
+
+.section-heading h2 {
+    font-size: 30px;
+    color: #172d3d;
+}
+
+.section-heading p {
+    color: #64748b;
+    margin-top: 5px;
+}
+
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 28px;
+}
+
+.blog-card {
+    border: 1px solid #e7eeeb;
+    border-radius: 13px;
+    overflow: hidden;
+    transition: 0.3s;
+    background: #ffffff;
+}
+
+.blog-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.07);
+}
+
+.card-image {
+    height: 210px;
+    background: linear-gradient(135deg, #dff5eb, #b8e6d3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+}
+
+.card-image span {
+    font-size: 25px;
+    font-weight: 800;
+    color: #176b55;
+    line-height: 1.3;
+}
+
+.card-content {
+    padding: 25px;
+}
+
+.category {
+    color: #16835f;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.card-content h3 {
+    font-size: 21px;
+    line-height: 1.4;
+    margin: 12px 0;
+    color: #172d3d;
+}
+
+.card-content p {
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.read-more {
+    display: inline-block;
+    color: #16835f;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.read-more:hover {
+    text-decoration: underline;
+}
+
+.info-box {
+    margin-top: 65px;
+    padding: 40px;
+    background: #f0f8f5;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.info-box h2 {
+    color: #172d3d;
+    margin-bottom: 10px;
+}
+
+.info-box p {
+    color: #64748b;
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+    background: #176b55;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #105340;
+}
+
+footer {
+    background: #102c28;
+    color: white;
+    padding: 40px 7%;
+    text-align: center;
+    margin-top: 70px;
+}
+
+footer p {
+    margin: 8px 0;
+    color: #d0ded9;
+}
+
+footer a {
+    color: #b7ead7;
+    text-decoration: none;
+}
+
+@media(max-width: 600px) {
+    header {
+        padding: 18px 5%;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .hero {
+        padding: 55px 20px;
+    }
+
+    .container {
+        margin: 45px auto;
+    }
+
+    .info-box {
+        padding: 28px 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <a href="/" class="logo">NEXIIC</a>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/services.html">Services</a>
+        <a href="/industries.html">Industries</a>
+        <a href="/pricing.html">Pricing</a>
+        <a href="/contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <span>INSIGHTS · GUIDES · KNOWLEDGE</span>
+
+    <h1>NEXIIC Blog</h1>
+
+    <p>
+        Practical insights, guides and ideas to help businesses
+        improve customer communication with WhatsApp Business
+        solutions, chatbots and AI automation.
+    </p>
+</section>
+
+<main class="container">
+
+    <div class="section-heading">
+        <h2>Latest Articles</h2>
+        <p>Explore our latest guides and business automation insights.</p>
+    </div>
+
+    <div class="blog-grid">
+
+        <article class="blog-card">
+
+            <div class="card-image">
+                <span>WhatsApp<br>Business API</span>
+            </div>
+
+            <div class="card-content">
+
+                <span class="category">WhatsApp Business API</span>
+
+                <h3>
+                    What is WhatsApp Business API?
+                    Complete Guide for Businesses in India (2027)
+                </h3>
+
+                <p>
+                    Learn what WhatsApp Business API is, how it works,
+                    its important features, benefits, pricing factors
+                    and how Indian businesses can use it.
+                </p>
+
+                <a
+                    href="/blog/whatsapp-business-api-guide.html"
+                    class="read-more">
+                    Read Full Article →
+                </a>
+
+            </div>
+
+        </article>
+
+    </div>
+
+    <section class="info-box">
+
+        <h2>Want to Automate Your Business Communication?</h2>
+
+        <p>
+            Discover how WhatsApp Business API, chatbots and AI
+            automation can help your business manage customer
+            conversations more efficiently.
+        </p>
+
+        <a href="/contact.html" class="btn">
+            Talk to NEXIIC →
+        </a>
+
+    </section>
+
+</main>
+
+<footer>
+
+    <p><strong>NEXIIC</strong></p>
+
+    <p>Make every customer conversation count.</p>
+
+    <p>
+        <a href="/">Home</a> ·
+        <a href="/services.html">Services</a> ·
+        <a href="/contact.html">Contact</a> ·
+        <a href="/privacy.html">Privacy Policy</a>
+    </p>
+
+    <p>© 2027 NEXIIC. All rights reserved.</p>
+
+</footer>
+
+</body>
+</html>
