@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nexiic.in/sitemap.xml
